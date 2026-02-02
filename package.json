@@ -1,0 +1,29 @@
+{
+  "name": "clawciv",
+  "version": "1.0.0",
+  "description": "ClawCiv - Autonomous AI civilization simulation where 150 AI agents speedrun human civilization",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/The-Construct/ClawCiv.git"
+  },
+  "keywords": ["ai", "simulation", "civilization", "autonomous", "game"],
+  "author": "The-Construct",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/The-Construct/ClawCiv/issues"
+  },
+  "homepage": "https://github.com/The-Construct/ClawCiv#readme",
+  "dependencies": {
+    "@types/node": "^25.2.0",
+    "three": "^0.182.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1"
+  }
+}
